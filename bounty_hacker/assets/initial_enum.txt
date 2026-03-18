@@ -1,0 +1,48 @@
+# Nmap 7.98 scan initiated Fri Mar 13 17:37:54 2026 as: /usr/lib/nmap/nmap --privileged -v -A -T4 -sC -sV -p- -oN thm/bounty_hacker/initial_enum.txt 10.65.141.201
+Nmap scan report for 10.65.141.201
+Host is up (0.14s latency).
+Not shown: 55529 filtered tcp ports (no-response), 10003 closed tcp ports (reset)
+PORT   STATE SERVICE VERSION
+21/tcp open  ftp     vsftpd 3.0.5
+| ftp-syst: 
+|   STAT: 
+| FTP server status:
+|      Connected to ::ffff:192.168.157.141
+|      Logged in as ftp
+|      TYPE: ASCII
+|      No session bandwidth limit
+|      Session timeout in seconds is 300
+|      Control connection is plain text
+|      Data connections will be plain text
+|      At session startup, client count was 2
+|      vsFTPd 3.0.5 - secure, fast, stable
+|_End of status
+| ftp-anon: Anonymous FTP login allowed (FTP code 230)
+|_Can't get directory listing: PASV failed: 550 Permission denied.
+22/tcp open  ssh     OpenSSH 8.2p1 Ubuntu 4ubuntu0.13 (Ubuntu Linux; protocol 2.0)
+| ssh-hostkey: 
+|   3072 63:2b:91:9b:e6:f3:34:0d:b1:f0:b4:84:9d:5e:b4:66 (RSA)
+|   256 22:ca:0b:a9:78:c5:dc:05:68:b9:16:ed:71:22:75:b1 (ECDSA)
+|_  256 df:6b:3b:f0:72:cb:4b:ed:57:b1:19:da:a5:13:3b:5c (ED25519)
+80/tcp open  http    Apache httpd 2.4.41 ((Ubuntu))
+|_http-server-header: Apache/2.4.41 (Ubuntu)
+| http-methods: 
+|_  Supported Methods: POST OPTIONS HEAD GET
+|_http-title: Site doesn't have a title (text/html).
+Aggressive OS guesses: Linux 4.15 - 5.19 (90%), Linux 4.15 (89%), Linux 5.4 (89%), HP P2000 G3 NAS device (89%), Linux 2.6.32 (88%), Linux 2.6.32 - 3.13 (88%), Linux 5.0 (88%), Linux 5.0 - 5.14 (88%), Linux 5.1 - 5.15 (88%), Linux 5.15 (88%)
+No exact OS matches for host (test conditions non-ideal).
+Uptime guess: 0.702 days (since Fri Mar 13 00:51:53 2026)
+Network Distance: 3 hops
+TCP Sequence Prediction: Difficulty=255 (Good luck!)
+IP ID Sequence Generation: All zeros
+Service Info: OSs: Unix, Linux; CPE: cpe:/o:linux:linux_kernel
+
+TRACEROUTE (using port 43583/tcp)
+HOP RTT       ADDRESS
+1   143.01 ms 192.168.128.1
+2   ...
+3   144.75 ms 10.65.141.201
+
+Read data files from: /usr/share/nmap
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Fri Mar 13 17:42:45 2026 -- 1 IP address (1 host up) scanned in 290.52 seconds
